@@ -1,0 +1,9 @@
+apiVersion: backstage.io/v1alpha1
+kind: User
+metadata:
+  name: piassadev
+spec:
+  profile:
+    displayName: Gabriel Piassa
+    email: gabriel.piassa98@gmail.com
+  memberOf: []
